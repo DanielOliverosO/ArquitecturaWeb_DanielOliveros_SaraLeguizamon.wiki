@@ -4,7 +4,7 @@ Bienvenido a la wiki del proyecto. Aquí encontrarás toda la información organ
 
 ---
 
-## **Índice Principal**
+## **★ Índice Principal**
 
 - [Introducción](Introducción) – Resumen del proyecto y características principales.
 - [Patrón elegido](Patrón_Elegido) – Explica por qué se seleccionó la arquitectura hexagonal para el proyecto.
@@ -13,3 +13,7 @@ Bienvenido a la wiki del proyecto. Aquí encontrarás toda la información organ
 - [Puertos y Adaptadores](Puertos_Adaptadores) – Explica cómo los puertos definen contratos que usa la aplicación.
 - [Flujo](Flujo) – Describe el recorrido de una petición en el programa.
 - [Trade-off](Trade-Off) – Compara los beneficios y costos de usar arquitectura hexagonal.
+
+---
+
+`Autores: Daniel Andrés Oliveros Olmos - Sara Nicolle Leguizamón Moreno`
