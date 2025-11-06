@@ -1,7 +1,7 @@
 # **Características principales**
 Esta sección detalla las principales funcionalidades que el sistema debe ofrecer a sus usuarios y las reglas de negocio estrictas que la aplicación (Casos de Uso) debe aplicar.
 
-1. ★ **Gestión de Cuentas**
+## 1. ★ **Gestión de Cuentas**
 
 | ㅤㅤㅤㅤㅤㅤ**Funcionalidad**ㅤㅤㅤㅤㅤ| ㅤㅤㅤ**Requisito/Regla de Negocio** ㅤㅤㅤㅤㅤ|
 | ------ | ----------------------------------------- |
@@ -10,7 +10,7 @@ Esta sección detalla las principales funcionalidades que el sistema debe ofrece
 
 ---
 
-2. ☆ **Gestión de Reservas**
+## 2. ☆ **Gestión de Reservas**
 
 |ㅤ ㅤ     ㅤ **Funcionalidad**ㅤ    ㅤ ㅤ|ㅤㅤㅤ    **Restricciones/Regla de Negocio**ㅤ  ㅤ ㅤ |
 | ------ | ----------------------------------------- |
@@ -27,7 +27,7 @@ Esta sección detalla las principales funcionalidades que el sistema debe ofrece
 
 ---
 
-3. ★ **Gestión de Pedidos**
+## 3. ★ **Gestión de Pedidos**
 
 | ㅤㅤㅤㅤㅤㅤㅤㅤ**Funcionalidad**ㅤㅤㅤㅤㅤㅤ ㅤㅤ| ㅤㅤㅤㅤ**Requisito/Regla de Negocio** ㅤㅤㅤㅤㅤㅤ|
 | ------ | ----------------------------------------- |
@@ -39,7 +39,7 @@ Esta sección detalla las principales funcionalidades que el sistema debe ofrece
 
 ---
 
-4. ☆ **Información general**
+## 4. ☆ **Información general**
 
 | ㅤㅤㅤㅤㅤ**Funcionalidad**ㅤㅤㅤㅤ| ㅤ**Requisito/Regla de Negocio** ㅤㅤㅤㅤㅤ|
 | ------ | ----------------------------------------- |
