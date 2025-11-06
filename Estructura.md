@@ -1,7 +1,7 @@
 # **Guía de Estructura y Encarpetado**
 ## **Vista y Relación**
 
-<img width="281" height="703" alt="img/Encarpetado.png" src="https://github.com/DanielOliverosO/ArquitecturaWeb_DanielOliveros_SaraLeguizamon/blob/main/img/Encarpetado.png?raw=true" /> <img width="881" height="703" alt="img/Patron_Hexagonal.png" src="https://github.com/DanielOliverosO/ArquitecturaWeb_DanielOliveros_SaraLeguizamon/blob/main/img/Patron_Hexagonal.png?raw=true"/>
+<img width="200" height="703" alt="img/Encarpetado.png" src="https://github.com/DanielOliverosO/ArquitecturaWeb_DanielOliveros_SaraLeguizamon/blob/main/img/Encarpetado.png?raw=true" /> <img width="800" height="703" alt="img/Patron_Hexagonal.png" src="https://github.com/DanielOliverosO/ArquitecturaWeb_DanielOliveros_SaraLeguizamon/blob/main/img/Patron_Hexagonal.png?raw=true"/>
 
 ---
 
