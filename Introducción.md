@@ -3,7 +3,7 @@ Esta sección detalla las principales funcionalidades que el sistema debe ofrece
 
 ## 1. ★ **Gestión de Cuentas**
 
-| ㅤㅤㅤㅤㅤ**Funcionalidad**ㅤㅤㅤㅤㅤ| ㅤㅤㅤ**Requisito/Regla de Negocio** ㅤㅤㅤㅤㅤ|
+| ㅤㅤㅤㅤ ㅤ**Funcionalidad**ㅤㅤㅤㅤ ㅤ| ㅤ   ㅤㅤ**Requisito/Regla de Negocio** ㅤㅤㅤㅤㅤ|
 | ------ | ----------------------------------------- |
 | ◾Crear Cuenta| El usuario debe poder registrarse en el sistema.|
 |🔹Iniciar Sesión| El usuario debe poder autenticarse para acceder a sus funciones personalizadas.|
