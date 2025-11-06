@@ -13,16 +13,24 @@ Esta sección detalla las principales funcionalidades que el sistema debe ofrece
 | **Funcionalidad**| **Restricciones/Regla de Negocio** |
 | ------ | ----------------------------------------- |
 | Crear Reserva| Se debe permitir al usuario seleccionar una fecha, hora y el número de personas.|
+| Antelación de Reserva| Mínimo 1 semana y máximo 2 meses de antelación.|
 | Ver Reservas| El usuario debe poder consultar un listado de sus reservas activas y pasadas.|
 | Ver Platillos| El usuario puede ver el menú para escoger comida dentro de su reserva.|
 | Ver Costo| Se debe informar al usuario del costo total de la reserva (incluyendo el pago parcial).|
-| Cancelar Reserva| El usuario debe poder cancelar una reserva con un tiempo máximo.|
-| Disponibilidad de Mesas| |
-| | |
-| | |
-| | |
-| | |
+| Proceso de Pago| Se debe cobrar la mitad del precio total de la reserva utilizando métodos de pago (PSP).|
+| Cancelar Reserva| El usuario debe poder cancelar una reserva.|
+| Antelación de Cancelación| La cancelación debe realizarse con mínimo 2 días de anticipación.|
+| Disponibilidad de Mesas| El sistema debe verificar si hay mesas libres a la hora solicitada.|
+| Mesas Únicas| No pueden existir dos reservas para la misma mesa en el mismo período de tiempo.|
 
+3. **Gestión de Pedidos**
+| **Funcionalidad**| **Requisito/Regla de Negocio** |
+| ------ | ----------------------------------------- |
+| Crear Pedido| El usuario debe poder crear un pedido para recoger en el local.|
+|||
+|||
+|||
+|||
 ---
 
 [Volver a Home](Home)  |  [Continuar a Justificación y patrón elegido](Patrón_Elegido)
