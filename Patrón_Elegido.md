@@ -18,4 +18,4 @@ Escogimos la arquitectura hexagonal porque, aunque el proyecto parece relativame
 
 ---
 
-[Volver a Introducción](Introducción)  |  [Continuar a Guía de Estructura y Encarpetado](Estructura)
+[Volver a Introducción](Introducción)  |  [Continuar a Vista de Estructura y Encarpetado](Estructura)
