@@ -1,5 +1,7 @@
 # **Puertos**
 
+Los Puertos son interfaces que definen los contratos funcionales del sistema, asegurando que el núcleo de la aplicación permanezca independiente de la tecnología.
+
 1. ★ **Puertos de Entrada:** En estos se encuentran las interfaces que seran los casos de uso, estos nos indican que operaciones se podran hacer en la aplicacion sin exponer nada interno de como se implementan
 2. ☆ **Puertos de Salida:** Es una interfaz que define las operaciones que el núcleo de la aplicación  necesita que realicen sistemas externos, como bases de datos, pasarelas de pago o servicios externos. Luego estos serán implementados por los adaptadores de salida.
 
